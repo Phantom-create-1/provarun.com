@@ -1,8 +1,8 @@
 # Provarun
 
-> Provarun is an iPhone app for reviewing sprint times from video over 50–800 metres. Timing is free, with optional Pro subscriptions. Videos and times stay locally on the iPhone; no account is required. Results are training measurements, not federation-certified race timing. The app interface is currently in German; an English version is on its way. Listed App Stores include Germany, Austria, Switzerland and Luxembourg.
+> Provarun is an iPhone app for reviewing sprint times from video over 50–800 metres. Timing is free, with optional Pro subscriptions. Videos and times stay locally on the iPhone; no account is required. Results are training measurements, not federation-certified race timing. The app is available in English and German.
 
-Provarun misst Sprintzeiten aus dem Video. Kostenlose Zeitmessung, optionales Pro-Abo, lokale Videos und Zeiten, ohne Konto. Die App-Oberfläche ist derzeit auf Deutsch; Englisch ist in Arbeit. Die Website gibt Studienbedingungen und Quellen an. Rekorde sind keine Durchschnittswerte. Ein Video-Bildabstand ist keine garantierte Messgenauigkeit.
+Provarun misst Sprintzeiten aus dem Video. Kostenlose Zeitmessung, optionales Pro-Abo, lokale Videos und Zeiten, ohne Konto. Die App gibt es auf Deutsch und Englisch. Die Website gibt Studienbedingungen und Quellen an. Rekorde sind keine Durchschnittswerte. Ein Video-Bildabstand ist keine garantierte Messgenauigkeit.
 
 ## Deutsch
 
@@ -26,9 +26,9 @@ Provarun misst Sprintzeiten aus dem Video. Kostenlose Zeitmessung, optionales Pr
 - [Returning to sprinting](https://provarun.com/en/return-to-sprinting.html): a four-week editorial guide.
 - [Provarun is here](https://provarun.com/en/provarun-is-here.html): the first release.
 
-## Support and legal information (German)
+## Support and legal information
 
-- [Support](https://provarun.com/support.html)
-- [Privacy](https://provarun.com/datenschutz.html)
-- [Legal notice](https://provarun.com/impressum.html)
-- [Terms](https://provarun.com/nutzungsbedingungen.html)
+- [Support](https://provarun.com/en/support.html) ([Deutsch](https://provarun.com/support.html))
+- [Privacy](https://provarun.com/en/privacy.html) ([Deutsch](https://provarun.com/datenschutz.html))
+- [Legal notice](https://provarun.com/en/legal-notice.html) ([Deutsch](https://provarun.com/impressum.html))
+- [Terms](https://provarun.com/en/terms.html) ([Deutsch](https://provarun.com/nutzungsbedingungen.html))
