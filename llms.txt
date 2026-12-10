@@ -6,6 +6,9 @@ Provarun misst Sprintzeiten aus dem Video. Kostenlose Zeitmessung, optionales Pr
 
 ## Deutsch
 
+- [Sprinten: Vorteile](https://provarun.com/geschichten-sprinten-vorteile.html): Nutzen mit Studienbedingungen und Primärquellen.
+- [Sprint-Weltrekorde in Zahlen](https://provarun.com/geschichten-sprint-weltrekorde.html): acht Freiluftrekorde, 100-m-Entwicklung und berechnete Vergleiche; Stand Dezember 2026.
+
 - [Provarun](https://provarun.com/): App, Aufbau, Preise und häufige Fragen.
 - [Über die App](https://provarun.com/ueber.html#app-fakten): aktueller Funktionsstand.
 - [Geschichten](https://provarun.com/blog.html): alle Beiträge.
@@ -16,6 +19,9 @@ Provarun misst Sprintzeiten aus dem Video. Kostenlose Zeitmessung, optionales Pr
 - [Provarun ist da](https://provarun.com/blog-provarun-ist-da.html): die erste Version.
 
 ## English
+
+- [Benefits of sprinting](https://provarun.com/en/benefits-of-sprinting.html): evidence, study conditions and a gradual start.
+- [Sprint world records](https://provarun.com/en/sprint-world-records.html): eight outdoor records, 100m progression and calculated comparisons; updated December 2026.
 
 - [Provarun](https://provarun.com/en/): app setup, pricing and FAQ.
 - [About the app](https://provarun.com/en/about.html#app-fakten): current features.

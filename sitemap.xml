@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://provarun.com/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://provarun.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://provarun.com/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://provarun.com/en/" />
   </url>
   <url>
     <loc>https://provarun.com/en/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://provarun.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://provarun.com/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://provarun.com/en/" />
@@ -144,4 +144,9 @@
     <loc>https://provarun.com/en/legal-notice.html</loc>
     <lastmod>2026-12-03</lastmod>
   </url>
+
+<url><loc>https://provarun.com/geschichten-sprinten-vorteile.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="de" href="https://provarun.com/geschichten-sprinten-vorteile.html"/><xhtml:link rel="alternate" hreflang="en" href="https://provarun.com/en/benefits-of-sprinting.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://provarun.com/en/benefits-of-sprinting.html"/></url>
+<url><loc>https://provarun.com/en/benefits-of-sprinting.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="de" href="https://provarun.com/geschichten-sprinten-vorteile.html"/><xhtml:link rel="alternate" hreflang="en" href="https://provarun.com/en/benefits-of-sprinting.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://provarun.com/en/benefits-of-sprinting.html"/></url>
+<url><loc>https://provarun.com/geschichten-sprint-weltrekorde.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="de" href="https://provarun.com/geschichten-sprint-weltrekorde.html"/><xhtml:link rel="alternate" hreflang="en" href="https://provarun.com/en/sprint-world-records.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://provarun.com/en/sprint-world-records.html"/></url>
+<url><loc>https://provarun.com/en/sprint-world-records.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="de" href="https://provarun.com/geschichten-sprint-weltrekorde.html"/><xhtml:link rel="alternate" hreflang="en" href="https://provarun.com/en/sprint-world-records.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://provarun.com/en/sprint-world-records.html"/></url>
 </urlset>

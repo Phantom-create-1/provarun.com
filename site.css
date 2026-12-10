@@ -624,3 +624,301 @@ li { margin-bottom: 16px; }
   .press-card::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; border-radius: inherit; background: radial-gradient(circle 360px at var(--press-x, 50%) var(--press-y, 50%), var(--orange), transparent 70%); opacity: 0; transition: opacity 500ms ease; }
   .press-card.is-hovering::before { opacity: .08; }
 }
+
+/* SEO Runde 1: ausschließlich kleine Startseiten. Alle Texte bleiben erreichbar.
+   82 % Kartenbreite plus 16 px Abstand lässt die nächste Karte sichtbar. */
+@media (max-width: 1023px) {
+  .home-r1 main { font-size: 1rem; line-height: 1.6; }
+  .home-r1 .chapter, .home-r1 .panther-moment { padding-block: 20px; }
+  .home-r1 .lead, .home-r1 .body-copy { font-size: 1rem; line-height: 1.6; }
+  .home-r1 main p { margin-bottom: 16px; }
+  .home-r1 .split, .home-r1 .setup-layout { gap: 20px; }
+  .home-r1 .eyebrow { margin-bottom: 16px; }
+  .home-r1 h2 { font-size: 1.875rem; margin-bottom: 20px; }
+  .home-r1 .section-head { margin-bottom: 24px; }
+  .home-r1 .section-head > .text-link { margin-top: 8px; }
+  .home-r1 .nature-intro { padding-bottom: 24px; }
+  .home-r1 .panther-details { margin-top: 20px; }
+  .home-r1 .source { margin-top: 12px; margin-bottom: 0; line-height: 1.6; }
+  .home-r1 .sprint-facts, .home-r1 .steps, .home-r1 .home-stories {
+    display: grid; grid-template-columns: none; grid-auto-flow: column;
+    grid-auto-columns: 82%; gap: 16px; overflow-x: auto;
+    scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
+    padding-block: 4px 16px; scroll-padding-inline: 0;
+  }
+  .home-r1 .sprint-facts > *, .home-r1 .steps > *, .home-r1 .home-stories > * { scroll-snap-align: start; }
+  .home-r1 [tabindex="0"]:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+  .home-r1 .sprint-fact { align-content: start; grid-template-rows: auto auto auto; }
+  .home-r1 .sprint-fact h3 { font-size: 1.75rem; }
+  .home-r1 .health-stats {
+    display: flex; gap: 16px; margin-top: 24px; overflow-x: auto;
+    scroll-snap-type: x mandatory; overscroll-behavior-x: contain; padding-bottom: 16px;
+  }
+  .home-r1 .health-study { flex: 0 0 82%; }
+  .home-r1 .health-study-pair { flex-basis: calc(164% + 16px); }
+  .home-r1 .health-study-values { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .home-r1 .health-study-pair > .source { max-width: calc((100% - 16px) / 2); }
+  .home-r1 .health-stat { scroll-snap-align: start; }
+  .home-r1 .health-stat h3 { font-size: 2.625rem; margin-bottom: 12px; }
+  .home-r1 .health-stat .eyebrow { margin-bottom: 8px; }
+  .home-r1 .health-stat > p:last-child { margin-bottom: 0; }
+  .home-r1 .steps { margin-top: 24px; }
+  .home-r1 .steps li { min-height: 192px; padding: 20px 24px; justify-content: start; }
+  .home-r1 .steps h3 { margin: 44px 0 12px; }
+  .home-r1 .step-number { top: 16px; right: 24px; }
+  .home-r1 .track-image img, .home-r1 .setup-image img { aspect-ratio: 16 / 10; height: auto; object-fit: cover; }
+  .home-r1 .pro-section .split { display: block; }
+  .home-r1 .pro-section .split::after { content: ""; display: block; clear: both; }
+  .home-r1 .pro-image { width: 120px; max-width: 120px; float: right; margin: 0 0 16px 16px; }
+  .home-r1 .prices { margin-block: 20px 16px; gap: 8px 24px; }
+  .home-r1 .screens { max-width: 248px; }
+  .home-r1 .screens .screen-figure:nth-child(2) { margin-top: 32px; }
+  .home-r1 .screen-figure figcaption { margin-top: 12px; font-size: .75rem; }
+  .home-r1 .press-card { padding: 32px 24px; }
+  .home-r1 .press-logo { width: 144px; }
+  .home-r1 .press-date { margin: 12px 0 24px; }
+  .home-r1 .press blockquote { font-size: 2.25rem; margin-bottom: 20px; }
+  .home-r1 .press blockquote p { margin: 0; }
+  .home-r1 .press-context, .home-r1 .quote-translation { margin-top: 16px; font-size: .8125rem; line-height: 1.5; }
+  .home-r1 .press .source { margin-top: 16px; font-size: .75rem; line-height: 1.6; }
+  .home-r1 .story-card .media { margin-bottom: 16px; aspect-ratio: 16 / 10; }
+  .home-r1 .story-card .label { margin-bottom: 12px; font-size: .75rem; }
+  .home-r1 .story-card h3 { font-size: 1.375rem; margin-bottom: 12px; }
+  .home-r1 .story-card p { margin-bottom: 12px; font-size: 1rem; }
+  .home-r1 .home-faq h2 { margin-bottom: 24px; }
+  .home-r1 .home-faq details { padding: 4px 20px; margin-bottom: 8px; }
+  .home-r1 .home-faq summary { font-size: 1rem; }
+  .home-r1 .closing { padding-block: 24px 40px; }
+  .home-r1 .closing-card { min-height: 500px; padding: 32px 20px 200px; }
+  .home-r1 .closing h2 { font-size: clamp(1.5rem, 7.2vw, 2rem); }
+  .home-r1 .notices { padding-bottom: 24px; gap: 16px; font-size: .8125rem; line-height: 1.6; }
+  .home-r1 .notices p { margin-bottom: 16px; }
+  .home-r1 .site-footer { padding-block: 24px; }
+  .home-r1 .site-footer::before { margin-top: -24px; margin-bottom: 24px; }
+  .home-r1 .footer-top { margin-bottom: 24px; }
+}
+@media (max-width: 800px) {
+  .home-r1 .hero .shell { padding-top: 24px; }
+  .home-r1 .hero h1 { font-size: 2.25rem; }
+  .home-r1 .hero-copy .lead, .home-r1 .hero h1 { margin-bottom: 24px; }
+  .home-r1 .hero-image { aspect-ratio: 16 / 10; }
+  .home-r1 .panther-stage picture { aspect-ratio: 16 / 10; }
+}
+
+/* Neue Geschichten: nur neue Seitenklassen, keine Änderung bestehender Layouts. */
+.benefits-list { padding-left: 1.5em; }
+.benefits-list > li { padding-left: .5em; margin-bottom: 40px; }
+.benefits-list > li::marker { color: var(--link); font-weight: 650; }
+.benefits-list strong { color: var(--text); }
+.records-page .record-figure { width: 100%; max-width: 720px; margin-block: 32px 56px; }
+.record-svg { display: block; width: 100%; max-width: 540px; height: auto; margin-inline: auto; background: var(--surface); border-radius: 24px; }
+.progression-panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.record-figure figcaption { margin-top: 16px; color: var(--secondary); font-size: .875rem; line-height: 1.7; }
+.record-data { margin-top: 12px; font-size: .875rem; }
+.record-data summary { padding-block: 12px; min-height: 44px; cursor: pointer; color: var(--link); }
+.records-page .table-scroll { max-width: 100%; }
+.records-page table { font-variant-numeric: tabular-nums; }
+.records-page td, .records-page th { padding: 12px 16px; }
+.records-page td a { display: inline-block; padding-block: 8px; min-height: 44px; }
+.record-calculator { margin-block: 32px; padding: 24px; border-radius: var(--radius); background: var(--surface); }
+.record-calculator label { display: block; margin-bottom: 8px; }
+.record-calculator select, .record-calculator input { display: block; width: 100%; min-width: 0; min-height: 48px; margin-bottom: 20px; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--text); font: inherit; }
+.record-calculator :focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+.record-calculator .button { font-family: inherit; cursor: pointer; }
+.record-calculator .comparison-result { margin: 24px 0 0; }
+@media (max-width: 800px) {
+  .progression-panels { grid-template-columns: 1fr; }
+  .records-page .article-cover img, .benefits-page .article-cover img { aspect-ratio: 16 / 10; object-fit: cover; }
+  .records-page .contents, .benefits-page .contents { margin-bottom: 40px; }
+  .records-page .prose, .benefits-page .prose { overflow-wrap: anywhere; }
+  .records-page .prose figure { margin-block: 32px 48px; }
+}
+/* Claudian R1: Vergleichsgrafiken Sprint vs. Ausdauer (Gillen 2016). Reines HTML/CSS, ohne JS. */
+.vgl { margin: clamp(40px, 6vw, 72px) 0; padding: clamp(22px, 4vw, 40px); background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); }
+.vgl__kicker { margin: 0 0 10px; font-size: .75rem; letter-spacing: .16em; text-transform: uppercase; color: var(--link); }
+.vgl__titel { margin: 0 0 6px; font-size: var(--type-title); line-height: 1.12; letter-spacing: -.02em; color: var(--text); font-weight: 600; }
+.vgl__unter { margin: 0 0 clamp(24px, 4vw, 36px); color: var(--secondary); font-size: 1rem; line-height: 1.5; max-width: 56ch; }
+.vgl__legende { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0 0 22px; padding: 0; list-style: none; font-size: .875rem; color: var(--secondary); }
+.vgl__legende li { display: flex; align-items: center; gap: 8px; }
+.vgl__punkt { width: 12px; height: 12px; border-radius: 4px; background: var(--orange); flex: none; }
+.vgl__punkt--ruhig { background: #8C857A; }
+.vgl__punkt--hart { background: var(--orange); }
+.vgl__punkt--leicht { background: #4A443D; }
+/* Zeit pro Woche */
+.vgl-zeit { display: grid; gap: 22px; }
+.vgl-zeit__zeile { display: grid; gap: 8px; }
+.vgl-zeit__kopf { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-size: .9375rem; color: var(--secondary); }
+.vgl-zeit__kopf strong { color: var(--text); font-weight: 600; }
+.vgl-zeit__wert { font-variant-numeric: tabular-nums; color: var(--text); font-weight: 600; white-space: nowrap; }
+.vgl-zeit__bahn { position: relative; height: 28px; border-radius: 6px; background: repeating-linear-gradient(90deg, transparent 0 calc(20% - 1px), #ffffff10 calc(20% - 1px) 20%); }
+.vgl-zeit__balken { display: flex; gap: 2px; height: 100%; }
+.vgl-zeit__teil { height: 100%; border-radius: 2px; }
+.vgl-zeit__teil:first-child { border-radius: 6px 2px 2px 6px; }
+.vgl-zeit__teil:last-child { border-radius: 2px 6px 6px 2px; }
+.vgl-zeit__teil--hart { background: var(--orange); min-width: 6px; }
+.vgl-zeit__teil--leicht { background: #4A443D; }
+.vgl-zeit__teil--ruhig { background: #8C857A; }
+.vgl-zeit__achse { display: flex; justify-content: space-between; margin-top: 4px; font-size: .75rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.vgl-zeit__notiz { margin: 2px 0 0; font-size: .875rem; color: var(--link); }
+/* Ergebnis */
+.vgl-erg { display: grid; gap: 26px; }
+.vgl-erg__gruppe { display: grid; gap: 7px; }
+.vgl-erg__name { margin: 0 0 2px; font-size: .9375rem; color: var(--text); font-weight: 600; }
+.vgl-erg__name span { display: block; font-weight: 400; color: var(--muted); font-size: .8125rem; margin-top: 2px; }
+.vgl-erg__zeile { display: grid; grid-template-columns: 92px 1fr; align-items: center; gap: 12px; font-size: .8125rem; color: var(--secondary); }
+.vgl-erg__spur { position: relative; height: 22px; }
+.vgl-erg__balken { height: 100%; border-radius: 0 4px 4px 0; background: #8C857A; display: flex; align-items: center; justify-content: flex-end; min-width: 44px; }
+.vgl-erg__balken--sprint { background: var(--orange); }
+.vgl-erg__zahl { padding: 0 8px; font-size: .8125rem; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--on-orange); }
+.vgl-erg__balken:not(.vgl-erg__balken--sprint) .vgl-erg__zahl { color: #11100F; }
+.vgl__quelle { margin: clamp(22px, 3vw, 30px) 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: .8125rem; line-height: 1.5; color: var(--muted); }
+.vgl__quelle a { color: var(--link); }
+.vgl details { margin-top: 12px; font-size: .8125rem; color: var(--muted); }
+.vgl summary { cursor: pointer; color: var(--secondary); }
+.vgl table { width: 100%; margin-top: 10px; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.vgl th, .vgl td { text-align: left; padding: 6px 8px 6px 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+.vgl th { color: var(--secondary); }
+@media (max-width: 520px) {
+  .vgl { border-radius: 24px; }
+  .vgl-erg__zeile { grid-template-columns: 74px 1fr; gap: 8px; }
+}
+@media (forced-colors: active) {
+  .vgl-zeit__teil, .vgl-erg__balken, .vgl__punkt { forced-color-adjust: none; border: 1px solid CanvasText; }
+}
+.vgl .vgl__legende li { margin: 0; padding: 0; }
+.vgl .vgl__legende li::before { content: none; }
+.vgl-zeit__teil--leicht, .vgl__punkt--leicht { box-shadow: inset 0 0 0 1px #6b645a; }
+/* Claudian R1: Am Desktop eine ruhige Reihe mit drei Karten, am Handy wischt man durch alle. */
+@media (min-width: 1024px) { .home-stories > .story-card:nth-child(n+4) { display: none; } }
+/* ===== Claudian R1: Rekorde-Seite ===== */
+.rk-seite { --rk-m: var(--orange); --rk-w: #F2EEE6; --rk-spur: #2A2622; }
+.rk-hero { padding-bottom: clamp(24px, 4vw, 48px); }
+.rk-sek { padding-block: clamp(48px, 6vw, 88px); border-top: 1px solid #ffffff0d; }
+.rk-sek .shell > h2 { font-size: var(--type-title); line-height: 1.12; letter-spacing: -.025em; margin: 0 0 16px; max-width: 24ch; }
+.rk-text { color: var(--secondary); max-width: 62ch; margin: 0 0 clamp(28px, 4vw, 44px); }
+.rk-quelle { margin: 20px 0 0; font-size: .8125rem; color: var(--muted); max-width: 80ch; }
+.rk-quelle a, .rk-quellen a { color: var(--link); }
+/* Tafel */
+.rk-tafel { display: grid; grid-template-columns: 90px repeat(4, minmax(0, 1fr)); gap: 12px; align-items: stretch; }
+.rk-tafel__reihe { margin: 0; align-self: center; font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.rk-tafel__karte { display: flex; flex-direction: column; gap: 4px; padding: 22px 22px 20px; border-radius: 24px; background: linear-gradient(145deg, #221F1B, var(--surface)); box-shadow: var(--shadow); text-decoration: none; color: var(--text); transition: transform .3s ease, box-shadow .3s ease; }
+.rk-tafel__karte:hover { transform: translateY(-3px); box-shadow: var(--shadow-float); }
+.rk-tafel__dist { font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--link); }
+.rk-tafel__zeit { font-size: clamp(2rem, 3.4vw, 3rem); font-weight: 600; letter-spacing: -.03em; line-height: 1.05; font-variant-numeric: tabular-nums; margin-top: 6px; }
+.rk-tafel__s { font-size: .45em; font-weight: 500; color: var(--secondary); margin-left: 3px; letter-spacing: 0; }
+.rk-tafel__name { font-size: .9375rem; color: var(--text); margin-top: 6px; }
+.rk-tafel__info { font-size: .8125rem; color: var(--muted); }
+/* Diagramm */
+.rk-figur { margin: 0; padding: clamp(16px, 3vw, 32px); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
+.rk-chart { display: block; width: 100%; height: auto; font-family: inherit; }
+.rk-chart--mobil { display: none; }
+.rk-grid { stroke: #ffffff14; stroke-width: 1; }
+.rk-grid--strich { stroke-dasharray: 3 5; stroke: #ffffff26; }
+.rk-achse { fill: var(--muted); }
+.rk-label { fill: var(--secondary); }
+.rk-ende { font-weight: 600; }
+.rk-punkt { stroke: var(--surface); stroke-width: 2; cursor: default; }
+.rk-punkt:hover { r: 6; }
+.rk-legende { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 16px; font-size: .8125rem; color: var(--secondary); }
+.rk-leg { display: inline-flex; align-items: center; gap: 8px; }
+.rk-leg::before { content: ""; width: 22px; height: 0; border-top: 3px solid currentColor; }
+.rk-leg--m::before { border-color: var(--rk-m); } .rk-leg--w::before { border-color: var(--rk-w); }
+.rk-leg--hand::before { border-top-style: dashed; border-color: var(--muted); } .rk-leg--elek::before { border-color: var(--muted); }
+.rk-details { margin-top: 16px; font-size: .8125rem; color: var(--muted); }
+.rk-details summary, .rk-rechner__bsp caption { cursor: pointer; color: var(--secondary); }
+.rk-scroll { max-height: 320px; overflow: auto; margin-top: 10px; }
+.rk-seite table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: .8125rem; }
+.rk-seite th, .rk-seite td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+.rk-seite th { color: var(--secondary); }
+/* Fotofinish */
+.rk-foto { padding: clamp(20px, 3vw, 32px); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
+.rk-foto__bahnen { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.rk-bahn { display: grid; grid-template-columns: 28px minmax(0, 1fr) auto; grid-template-areas: "nr name wert" "nr spur spur"; column-gap: 12px; row-gap: 6px; padding: 10px 0; margin: 0; border-bottom: 1px solid #ffffff0f; }
+.rk-bahn__nr { grid-area: nr; align-self: center; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; font-size: .8125rem; font-weight: 600; color: var(--secondary); background: #ffffff0d; }
+.rk-bahn__name { grid-area: name; font-size: .9375rem; color: var(--text); }
+.rk-bahn__name em { font-style: normal; color: var(--muted); font-size: .8125rem; margin-left: 6px; }
+.rk-bahn__wert { grid-area: wert; font-size: .875rem; font-variant-numeric: tabular-nums; color: var(--secondary); white-space: nowrap; }
+.rk-bahn__spur { grid-area: spur; position: relative; height: 14px; border-radius: 7px; background: linear-gradient(90deg, #8a3a1c33, #b4552a40); margin-right: 2px; }
+.rk-bahn__spur::after { content: ""; position: absolute; right: -2px; top: -6px; bottom: -6px; width: 4px; border-radius: 2px; background: repeating-linear-gradient(180deg, #F2EEE6 0 4px, #11100F 4px 8px); }
+.rk-bahn__laeufer { position: absolute; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--rk-w); box-shadow: 0 0 0 3px var(--surface); }
+.rk-bahn--bolt .rk-bahn__laeufer { background: var(--rk-m); width: 18px; height: 18px; margin: -9px 0 0 -9px; box-shadow: 0 0 0 3px var(--surface), 0 0 18px #DE652C99; }
+.rk-bahn--bolt .rk-bahn__name, .rk-bahn--bolt .rk-bahn__wert { color: var(--link); font-weight: 600; }
+.rk-foto__skala { position: relative; height: 24px; margin: 10px 2px 0 40px; font-size: .75rem; color: var(--muted); }
+.rk-foto__skala span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.rk-foto__skala span:first-child { transform: none; }
+.rk-foto__ziel { transform: translateX(-100%) !important; color: var(--text); }
+/* Rekordalter */
+.rk-alter { list-style: none; margin: 0; padding: clamp(20px, 3vw, 32px) clamp(20px, 3vw, 32px) 8px; border-radius: var(--radius) var(--radius) 0 0; background: var(--surface); display: grid; gap: 14px; }
+.rk-alter__zeile { display: grid; grid-template-columns: minmax(150px, 220px) 1fr 82px; align-items: center; gap: 14px; margin: 0; font-size: .875rem; color: var(--secondary); }
+.rk-alter__name strong { color: var(--text); font-weight: 600; }
+.rk-alter__spur { position: relative; height: 24px; background: repeating-linear-gradient(90deg, #ffffff0a 0 1px, transparent 1px calc(100% / 4.695)); border-radius: 6px; }
+.rk-alter__balken { position: absolute; top: 0; bottom: 0; border-radius: 6px; background: linear-gradient(90deg, var(--rk-m), #DE652C55); display: flex; align-items: center; }
+.rk-alter__zeile--women .rk-alter__balken { background: linear-gradient(90deg, var(--rk-w), #F2EEE640); }
+.rk-alter__jahr { padding-left: 8px; font-size: .75rem; font-weight: 600; color: #11100F; font-variant-numeric: tabular-nums; }
+.rk-alter__wert { text-align: right; font-variant-numeric: tabular-nums; color: var(--text); font-weight: 600; }
+.rk-alter__skala { display: grid; grid-template-columns: minmax(150px, 220px) 1fr 82px; gap: 14px; padding: 8px clamp(20px, 3vw, 32px) clamp(16px, 2.5vw, 24px); background: var(--surface); border-radius: 0 0 var(--radius) var(--radius); box-shadow: var(--shadow); font-size: .75rem; color: var(--muted); }
+.rk-alter__skalaspur { position: relative; height: 16px; }
+.rk-alter__skalaspur span { position: absolute; transform: translateX(-50%); }
+.rk-alter__skalaspur span:first-child { transform: none; }
+/* Tempo */
+.rk-tempo { padding: clamp(20px, 3vw, 32px); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); display: grid; gap: 22px; }
+.rk-tempo__dist { margin: 0 0 6px; font-weight: 600; color: var(--text); }
+.rk-tempo__dist span { font-weight: 400; font-size: .8125rem; color: var(--muted); margin-left: 10px; }
+.rk-tempo__zeile { display: grid; grid-template-columns: 22px 1fr; align-items: center; gap: 10px; margin-top: 5px; font-size: .8125rem; color: var(--secondary); }
+.rk-tempo__spur { position: relative; height: 22px; }
+.rk-tempo__balken { display: flex; justify-content: flex-end; align-items: center; height: 100%; border-radius: 0 6px 6px 0; }
+.rk-tempo__balken b { padding: 0 8px; font-size: .8125rem; font-variant-numeric: tabular-nums; color: #11100F; }
+.rk-tempo__balken--m { background: var(--rk-m); } .rk-tempo__balken--w { background: var(--rk-w); }
+.rk-tempo__skala { display: grid; grid-template-columns: 22px 1fr; gap: 10px; font-size: .75rem; color: var(--muted); }
+.rk-tempo__skalaspur { position: relative; height: 16px; }
+.rk-tempo__skalaspur span { position: absolute; transform: translateX(-50%); }
+.rk-tempo__skalaspur span:first-child { transform: none; } .rk-tempo__skalaspur span:last-child { transform: translateX(-100%); white-space: nowrap; }
+/* Rechner */
+.rk-rechner { padding: clamp(22px, 4vw, 40px); border-radius: var(--radius); background: radial-gradient(120% 140% at 0% 0%, #2B1A12, var(--surface) 60%); box-shadow: var(--shadow-float); }
+.rk-rechner__form { display: grid; grid-template-columns: 1.4fr 1fr auto; gap: 14px; align-items: end; }
+.rk-rechner__form label { display: grid; gap: 8px; font-size: .8125rem; color: var(--secondary); }
+.rk-rechner__form select, .rk-rechner__form input { height: 52px; padding: 0 16px; border-radius: 16px; border: 1px solid var(--line); background: #11100F; color: var(--text); font: inherit; font-size: 1rem; }
+.rk-rechner__form input[aria-invalid="true"] { border-color: var(--orange); }
+.rk-rechner__form .button { height: 52px; }
+.rk-rechner__ergebnis { margin-top: clamp(24px, 4vw, 36px); }
+.rk-rechner__zahl { margin: 0; font-size: clamp(2rem, 4.4vw, 3.5rem); font-weight: 600; letter-spacing: -.03em; line-height: 1.05; color: var(--text); font-variant-numeric: tabular-nums; }
+.rk-rechner__bahn { position: relative; height: 16px; margin: 22px 9px 0; border-radius: 8px; background: linear-gradient(90deg, #8a3a1c40, #b4552a55); }
+.rk-rechner__rek { position: absolute; right: -9px; top: 50%; width: 18px; height: 18px; margin-top: -9px; border-radius: 50%; background: var(--orange); box-shadow: 0 0 0 3px var(--surface), 0 0 18px #DE652C99; }
+.rk-rechner__du { position: absolute; top: 50%; width: 18px; height: 18px; margin: -9px 0 0 -9px; border-radius: 50%; background: var(--rk-w); box-shadow: 0 0 0 3px var(--surface); transition: left .6s cubic-bezier(.2,.8,.2,1); }
+.rk-rechner__text { margin: 14px 0 0; color: var(--secondary); font-size: .9375rem; }
+.rk-rechner__bsp { margin-top: clamp(24px, 4vw, 36px); }
+.rk-rechner__bsp caption { text-align: left; padding-bottom: 8px; cursor: auto; }
+.rk-rechner__form:not([hidden]) ~ .rk-rechner__bsp { display: none; }
+/* Abschluss */
+.rk-schmal > * { max-width: 860px; }
+.rk-cta { padding: clamp(24px, 4vw, 44px); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); margin-bottom: clamp(48px, 7vw, 88px); }
+.rk-cta h2 { margin: 0 0 12px; font-size: var(--type-title); }
+.rk-cta p { color: var(--secondary); max-width: 56ch; }
+.rk-mehr { margin: 22px 0 0; font-size: .875rem; } .rk-mehr a { color: var(--link); }
+.rk-quellen-h { margin-top: clamp(40px, 6vw, 64px); font-size: 1.25rem; }
+.rk-quellen { padding-left: 18px; color: var(--secondary); font-size: .9375rem; }
+@media (max-width: 900px) {
+  .rk-tafel { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rk-tafel__reihe { grid-column: 1 / -1; margin-top: 10px; }
+  .rk-alter__zeile, .rk-alter__skala { grid-template-columns: 1fr 86px; row-gap: 6px; }
+  .rk-alter__wert { white-space: nowrap; }
+  .rk-alter__name { grid-column: 1 / -1; }
+  .rk-alter__skala > span:first-child { display: none; }
+  .rk-rechner__form { grid-template-columns: 1fr; }
+}
+@media (max-width: 700px) {
+  .rk-chart--desk { display: none; } .rk-chart--mobil { display: block; }
+  .rk-tafel { gap: 10px; }
+  .rk-tafel__karte { padding: 16px 16px 14px; border-radius: 20px; }
+  .rk-tafel__info { font-size: .75rem; }
+  .rk-bahn__name em { display: block; margin-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .rk-rechner__du, .rk-tafel__karte { transition: none; } }
+
+@media (max-width: 900px) { .rk-alter__skalaspur span:nth-child(2), .rk-alter__skalaspur span:nth-child(4) { display: none; } }
+@media (max-width: 420px) {
+  .rk-bahn { grid-template-columns: 28px minmax(0, 1fr); grid-template-areas: "nr name" "nr wert" "nr spur"; row-gap: 4px; }
+  .rk-bahn__name em { display: inline; margin-left: 6px; white-space: nowrap; }
+  .rk-bahn__wert { font-size: .8125rem; }
+  .rk-foto__skala span:nth-child(2), .rk-foto__skala span:nth-child(4) { display: none; }
+}
