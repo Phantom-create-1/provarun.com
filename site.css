@@ -922,3 +922,78 @@ li { margin-bottom: 16px; }
   .rk-bahn__wert { font-size: .8125rem; }
   .rk-foto__skala span:nth-child(2), .rk-foto__skala span:nth-child(4) { display: none; }
 }
+
+/* Tutorial-Video „So filmst du deinen Lauf richtig“ (Vorschau 14.12.2026).
+   Eine Karte: Kopf, Kapitel und Video. Kapitel springen ins Video (site.js).
+   Ohne JS bleibt ein normales Video mit Steuerung, die Kapitel sind dann reine Übersicht. */
+.tutorial-card { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: ". player" "copy player" "chapters player" "cta player" ". player"; grid-template-rows: 1fr auto auto auto 1fr; column-gap: clamp(40px, 6vw, 96px); padding: clamp(32px, 4vw, 56px); background: linear-gradient(145deg, #211E1A, var(--surface)); border-radius: var(--radius); box-shadow: var(--shadow-float); }
+.tutorial-copy { grid-area: copy; }
+.tutorial-copy h2 { margin-bottom: 20px; }
+.tutorial-copy .lead { max-width: 26em; margin-bottom: 0; text-wrap: pretty; }
+.tutorial-chapters { grid-area: chapters; list-style: none; padding: 0; margin: 32px 0 0; max-width: 560px; counter-reset: none; }
+.tutorial-chapters li { margin: 0; border-top: 1px solid #F2EEE61A; }
+.tutorial-chapters li:last-child { border-bottom: 1px solid #F2EEE61A; }
+.tutorial-chapters button { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; grid-template-areas: "num name time" "num note time"; align-items: baseline; column-gap: 16px; width: 100%; min-height: 44px; padding: 12px 8px 12px 0; background: none; border: 0; color: var(--text); font: inherit; text-align: left; cursor: pointer; transition: color 200ms ease; }
+.tutorial-num { grid-area: num; font: 500 var(--type-small)/1.4 ui-monospace, "SF Mono", Menlo, monospace; color: var(--muted); transition: color 200ms ease; }
+.tutorial-name { grid-area: name; font-size: 1.0625rem; font-weight: 550; line-height: 1.35; letter-spacing: -.01em; }
+.tutorial-note { grid-area: note; font-size: var(--type-small); line-height: 1.5; color: var(--muted); }
+.tutorial-time { grid-area: time; font: var(--type-small)/1.4 ui-monospace, "SF Mono", Menlo, monospace; color: var(--muted); }
+.tutorial-chapters button:hover .tutorial-name, .tutorial-chapters button:hover .tutorial-num { color: var(--link); }
+.tutorial-chapters button[aria-current] .tutorial-name, .tutorial-chapters button[aria-current] .tutorial-num, .tutorial-chapters button[aria-current] .tutorial-time { color: var(--link); }
+.tutorial-chapters button:focus-visible, .tutorial-play:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 12px; }
+.tutorial-cta { grid-area: cta; margin-top: 32px; }
+.tutorial-player { grid-area: player; align-self: center; margin: 0; }
+.tutorial-frame { position: relative; height: min(660px, calc(100svh - 176px)); min-height: 440px; aspect-ratio: 9 / 16; padding: 7px; border-radius: 44px; background: #0A0908; box-shadow: var(--shadow-float), inset 0 0 0 1px #F2EEE61F; }
+.tutorial-frame video { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 37px; background: #000; }
+.tutorial-frame video p { padding: 24px; font-size: var(--type-small); }
+.tutorial-play { position: absolute; left: 50%; top: 68%; transform: translate(-50%, -50%); display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 12px 22px 12px 16px; background: var(--orange); color: var(--on-orange); border: 0; border-radius: 999px; box-shadow: 0 16px 40px -12px #000C; font: 650 var(--type-small)/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; white-space: nowrap; cursor: pointer; transition: background 200ms ease, transform 200ms ease; }
+.tutorial-play svg { width: 22px; height: 22px; flex: none; }
+.tutorial-play:hover { background: var(--link); transform: translate(-50%, -50%) scale(1.03); }
+.tutorial-play-time { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-weight: 500; opacity: .72; }
+.tutorial-play[hidden], .tutorial.is-started .tutorial-play { display: none; }
+.tutorial-player figcaption { margin-top: 16px; max-width: calc(min(660px, 100svh - 176px) * 9 / 16); font-size: .75rem; line-height: 1.5; color: var(--muted); text-align: center; }
+@media (min-width: 801px) {
+  .tutorial .shell { max-width: none; width: var(--card-w); padding-inline: 0; }
+}
+@media (min-width: 1024px) {
+  .tutorial-card { column-gap: clamp(40px, 5vw, 80px); }
+  .tutorial-copy h2 { margin-bottom: 16px; }
+  .tutorial-copy .lead { max-width: 34em; }
+  .tutorial-chapters { margin-top: 28px; max-width: 640px; }
+  /* Eine Zeile pro Kapitel: Nummer, Name, kurzer Satz, Zeitmarke. */
+  .tutorial-chapters button { grid-template-columns: 32px 128px minmax(0, 1fr) auto; grid-template-areas: "num name note time"; padding-block: 12px; }
+  .tutorial-cta { margin-top: 28px; }
+}
+/* Handy und Tablet: Kopf oben, darunter Video und Kapitel nebeneinander. */
+@media (max-width: 1023px) {
+  .tutorial-card { grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); grid-template-areas: "copy copy" "player chapters" "cta cta"; grid-template-rows: auto; column-gap: 14px; padding: 24px 16px 20px; }
+  .tutorial-copy { padding-inline: 4px; }
+  .tutorial-copy { align-self: start; margin-bottom: 20px; }
+  .tutorial-frame { height: auto; min-height: 0; width: 100%; padding: 5px; border-radius: 30px; }
+  .tutorial-frame video { height: auto; aspect-ratio: 9 / 16; border-radius: 25px; }
+  .tutorial-chapters { margin: 0; align-self: center; }
+  .tutorial-chapters button { grid-template-columns: 22px minmax(0, 1fr); grid-template-areas: "num name" "num time"; column-gap: 6px; padding: 7px 0; }
+  .tutorial-num { font-size: .75rem; }
+  .tutorial-name { font-size: .9375rem; }
+  .tutorial-note { display: none; }
+  .tutorial-time { font-size: .75rem; }
+  .tutorial-play { top: 70%; width: 56px; height: 56px; min-height: 0; padding: 0; justify-content: center; }
+  .tutorial-play svg { width: 24px; height: 24px; margin-left: 3px; }
+  .tutorial-play-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .tutorial-play-time { display: none; }
+  .tutorial-player figcaption { max-width: none; font-size: .6875rem; line-height: 1.45; text-align: center; margin-top: 10px; }
+  .tutorial-cta { margin-top: 20px; }
+  .tutorial-cta .button { width: 100%; }
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  .tutorial-card { grid-template-columns: minmax(0, 360px) minmax(0, 1fr); column-gap: 40px; padding: 40px; }
+  .tutorial-chapters button { grid-template-columns: 28px minmax(0, 1fr) auto; grid-template-areas: "num name time" "num note note"; column-gap: 10px; padding: 10px 0; }
+  .tutorial-note { display: block; }
+  .tutorial-name { font-size: 1.0625rem; }
+}
+@media (max-width: 370px) {
+  .tutorial-card { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+  .tutorial-chapters button { grid-template-columns: minmax(0, 1fr); grid-template-areas: "name" "time"; }
+  .tutorial-num { display: none; }
+  .tutorial-name { font-size: .875rem; }
+}

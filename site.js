@@ -136,3 +136,58 @@
   if (hover.addEventListener) hover.addEventListener('change', resetAll);
   else if (hover.addListener) hover.addListener(resetAll);
 })();
+
+/* Tutorial-Video: großer Startknopf und Kapitel, die ins Video springen.
+   Ohne JS bleibt das Video mit der normalen Steuerung bedienbar. */
+(() => {
+  'use strict';
+  for (const section of document.querySelectorAll('.tutorial')) {
+    const video = section.querySelector('video');
+    const start = section.querySelector('.tutorial-play');
+    const buttons = [...section.querySelectorAll('.tutorial-chapters button[data-time]')];
+    if (!video) continue;
+    const times = buttons.map(button => parseFloat(button.dataset.time));
+    const begin = () => {
+      if (section.classList.contains('is-started')) return;
+      section.classList.add('is-started');
+      video.controls = true;
+    };
+    if (start) {
+      // Vor dem ersten Abspielen nur Standbild und eigener Knopf, danach die Steuerung des Browsers.
+      video.controls = false;
+      start.hidden = false;
+      start.addEventListener('click', () => {
+        begin();
+        video.play().catch(() => {});
+        video.focus({ preventScroll: true });
+      });
+    }
+    video.addEventListener('play', begin);
+    const mark = () => {
+      let current = -1;
+      times.forEach((time, index) => { if (video.currentTime + .05 >= time) current = index; });
+      buttons.forEach((button, index) => {
+        if (index === current) button.setAttribute('aria-current', 'true');
+        else button.removeAttribute('aria-current');
+      });
+    };
+    video.addEventListener('timeupdate', mark);
+    video.addEventListener('seeked', mark);
+    buttons.forEach((button, index) => button.addEventListener('click', () => {
+      const time = times[index];
+      begin();
+      // Bei preload="none" fehlen noch die Metadaten: Die Startposition wird nach dem Laden gesetzt.
+      if (video.readyState < 1) {
+        video.addEventListener('loadedmetadata', () => {
+          if (Math.abs(video.currentTime - time) > .5) video.currentTime = time;
+        }, { once: true });
+      }
+      video.currentTime = time;
+      video.play().catch(() => {});
+      buttons.forEach((other, i) => {
+        if (i === index) other.setAttribute('aria-current', 'true');
+        else other.removeAttribute('aria-current');
+      });
+    }));
+  }
+})();
