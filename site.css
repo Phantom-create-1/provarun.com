@@ -1000,3 +1000,7 @@ li { margin-bottom: 16px; }
   .tutorial-num { display: none; }
   .tutorial-name { font-size: .875rem; }
 }
+
+/* Grafik in einer Antwort der Häufigen Fragen (Aufstellung auf der Bahn, 15.12.2026) */
+.faq-figure { display: block; margin-top: 24px; }
+.faq-figure img { display: block; width: 100%; height: auto; border-radius: 20px; }
