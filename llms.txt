@@ -1,8 +1,8 @@
 # Provarun
 
-> Provarun is an iPhone app for reviewing sprint times from video over 50–800 metres. Timing is free, with optional Pro subscriptions. Videos and times stay locally on the iPhone; no account is required. Results are training measurements, not federation-certified race timing. The app is available in English and German.
+> Provarun is an iPhone app for timing sprints from video, from 10 to 800 metres and over custom distances, filmed in portrait or landscape. Timing and Home Screen widgets are free. The optional Pro subscription adds six-week training plans for 50, 100, 200, 400 and 800 metres. Videos and times stay locally on the iPhone; no account is required. Results are training measurements, not federation-certified race timing. The app is available in English and German. Current version: 1.4, released on 25 December 2026.
 
-Provarun misst Sprintzeiten aus dem Video. Kostenlose Zeitmessung, optionales Pro-Abo, lokale Videos und Zeiten, ohne Konto. Die App gibt es auf Deutsch und Englisch. Die Website gibt Studienbedingungen und Quellen an. Rekorde sind keine Durchschnittswerte. Ein Video-Bildabstand ist keine garantierte Messgenauigkeit.
+Provarun misst Sprintzeiten aus dem Video, von 10 bis 800 m und über eigene Strecken, hochkant oder quer gefilmt. Kostenlose Zeitmessung und Widgets, optionales Pro-Abo mit Trainingsplänen für 50, 100, 200, 400 und 800 m, lokale Videos und Zeiten, ohne Konto. Die App gibt es auf Deutsch und Englisch. Die Website gibt Studienbedingungen und Quellen an. Rekorde sind keine Durchschnittswerte. Ein Video-Bildabstand ist keine garantierte Messgenauigkeit.
 
 ## Deutsch
 
